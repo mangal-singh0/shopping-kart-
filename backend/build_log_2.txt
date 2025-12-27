@@ -1,0 +1,437 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< com.awadhvastram:backend >----------------------
+[INFO] Building AWADH VASTRAM Backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.2.0:resources (default-resources) @ backend ---
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Using 'UTF-8' encoding to copy filtered properties files.
+[INFO] Copying 1 resource
+[INFO] Copying 0 resource
+[INFO] 
+[INFO] --- compiler:3.10.1:compile (default-compile) @ backend ---
+[INFO] Changes detected - recompiling the module!
+[INFO] Compiling 24 source files to C:\Users\91775\Downloads\zara website\backend\target\classes
+[INFO] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/WebSecurityConfig.java: C:\Users\91775\Downloads\zara website\backend\src\main\java\com\awadhvastram\backend\security\WebSecurityConfig.java uses or overrides a deprecated API.
+[INFO] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/WebSecurityConfig.java: Recompile with -Xlint:deprecation for details.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[11,8] class LoginRequest is public, should be declared in a file named LoginRequest.java
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[19,8] class SignupRequest is public, should be declared in a file named SignupRequest.java
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[29,8] class JwtResponse is public, should be declared in a file named JwtResponse.java
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[40,8] class MessageResponse is public, should be declared in a file named MessageResponse.java
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[9,2] cannot find symbol
+  symbol: class NoArgsConstructor
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[17,2] cannot find symbol
+  symbol: class NoArgsConstructor
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[27,2] cannot find symbol
+  symbol: class NoArgsConstructor
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[38,2] cannot find symbol
+  symbol: class NoArgsConstructor
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[18,3] cannot find symbol
+  symbol:   class ProductRepository
+  location: class com.awadhvastram.backend.controller.ProductController
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[40,12] cannot find symbol
+  symbol:   method setCreatedAt(java.lang.String)
+  location: variable product of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[49,41] cannot find symbol
+  symbol:   method getName()
+  location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[50,48] cannot find symbol
+  symbol:   method getDescription()
+  location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[51,42] cannot find symbol
+  symbol:   method getPrice()
+  location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[52,45] cannot find symbol
+  symbol:   method getCategory()
+  location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[53,43] cannot find symbol
+  symbol:   method getImages()
+  location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[54,43] cannot find symbol
+  symbol:   method getColors()
+  location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[55,42] cannot find symbol
+  symbol:   method getSizes()
+  location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[56,46] cannot find symbol
+  symbol:   method getInventory()
+  location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[68,36] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[86,17] cannot find symbol
+  symbol:   method setCreatedAt(java.lang.String)
+  location: variable review of type com.awadhvastram.backend.model.Product.Review
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[91,25] invalid method reference
+  cannot find symbol
+    symbol:   method getRating()
+    location: class com.awadhvastram.backend.model.Product.Review
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AdminController.java:[41,15] cannot find symbol
+  symbol:   method setRoles(java.util.Set<com.awadhvastram.backend.model.Role>)
+  location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AdminController.java:[43,36] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AdminController.java:[45,16] incompatible types: java.lang.Object cannot be converted to org.springframework.http.ResponseEntity<?>
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AdminController.java:[51,30] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[50,61] cannot find symbol
+  symbol:   method getUsername()
+  location: variable loginRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.LoginRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[54,63] cannot find symbol
+  symbol:   method getUsername()
+  location: variable loginRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.LoginRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[54,91] cannot find symbol
+  symbol:   method getPassword()
+  location: variable loginRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.LoginRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[67,32] constructor JwtResponse in class com.awadhvastram.backend.controller.JwtResponse cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.util.List<java.lang.String>
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[73,74] cannot find symbol
+  symbol:   method getUsername()
+  location: variable loginRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.LoginRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[82,80] cannot find symbol
+  symbol:   method getUsername()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[82,109] cannot find symbol
+  symbol:   method getEmail()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[84,54] cannot find symbol
+  symbol:   method getUsername()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[85,85] cannot find symbol
+  symbol:   method getUsername()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[87,47] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[90,51] cannot find symbol
+  symbol:   method getEmail()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[91,82] cannot find symbol
+  symbol:   method getEmail()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[93,47] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[96,39] cannot find symbol
+  symbol:   method getUsername()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[97,29] cannot find symbol
+  symbol:   method getEmail()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[98,44] cannot find symbol
+  symbol:   method getPassword()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[100,41] cannot find symbol
+  symbol:   method getRoles()
+  location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[128,9] cannot find symbol
+  symbol:   method setRoles(java.util.Set<com.awadhvastram.backend.model.Role>)
+  location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[131,71] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[131,112] cannot find symbol
+  symbol:   method getName()
+  location: variable r of type com.awadhvastram.backend.model.Role
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[134,30] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[23,10] cannot find symbol
+  symbol:   method setCreatedAt(java.lang.String)
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[24,10] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[25,10] cannot find symbol
+  symbol:   method setEstimatedDeliveryDate(java.lang.String)
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[27,63] constructor TrackingStep in class com.awadhvastram.backend.model.TrackingStep cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String,java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[32,10] cannot find symbol
+  symbol:   method setTrackingHistory(java.util.ArrayList<com.awadhvastram.backend.model.TrackingStep>)
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[63,16] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[65,56] cannot find symbol
+  symbol:   method getTrackingId()
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[65,89] cannot find symbol
+  symbol:   method getTrackingId()
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[66,20] cannot find symbol
+  symbol:   method setTrackingId(java.lang.String)
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[93,62] constructor TrackingStep in class com.awadhvastram.backend.model.TrackingStep cannot be applied to given types;
+  required: no arguments
+  found: java.lang.String,java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[99,20] cannot find symbol
+  symbol:   method getTrackingHistory()
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[100,20] cannot find symbol
+  symbol:   method setTrackingHistory(java.util.ArrayList<java.lang.Object>)
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[102,16] cannot find symbol
+  symbol:   method getTrackingHistory()
+  location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[32,46] cannot find symbol
+  symbol:   method getRoles()
+  location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[37,13] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[38,13] cannot find symbol
+  symbol:   method getUsername()
+  location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[39,13] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[40,13] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/config/SeedConfig.java:[16,37] constructor Role in class com.awadhvastram.backend.model.Role cannot be applied to given types;
+  required: no arguments
+  found: <nulltype>,com.awadhvastram.backend.model.ERole
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/config/SeedConfig.java:[19,37] constructor Role in class com.awadhvastram.backend.model.Role cannot be applied to given types;
+  required: no arguments
+  found: <nulltype>,com.awadhvastram.backend.model.ERole
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/config/SeedConfig.java:[22,37] constructor Role in class com.awadhvastram.backend.model.Role cannot be applied to given types;
+  required: no arguments
+  found: <nulltype>,com.awadhvastram.backend.model.ERole
+  reason: actual and formal argument lists differ in length
+[INFO] 67 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  21.266 s
+[INFO] Finished at: 2025-12-27T15:39:18+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.10.1:compile (default-compile) on project backend: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[11,8] class LoginRequest is public, should be declared in a file named LoginRequest.java
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[19,8] class SignupRequest is public, should be declared in a file named SignupRequest.java
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[29,8] class JwtResponse is public, should be declared in a file named JwtResponse.java
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[40,8] class MessageResponse is public, should be declared in a file named MessageResponse.java
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[9,2] cannot find symbol
+[ERROR]   symbol: class NoArgsConstructor
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[17,2] cannot find symbol
+[ERROR]   symbol: class NoArgsConstructor
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[27,2] cannot find symbol
+[ERROR]   symbol: class NoArgsConstructor
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthPayloads.java:[38,2] cannot find symbol
+[ERROR]   symbol: class NoArgsConstructor
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[18,3] cannot find symbol
+[ERROR]   symbol:   class ProductRepository
+[ERROR]   location: class com.awadhvastram.backend.controller.ProductController
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[40,12] cannot find symbol
+[ERROR]   symbol:   method setCreatedAt(java.lang.String)
+[ERROR]   location: variable product of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[49,41] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[50,48] cannot find symbol
+[ERROR]   symbol:   method getDescription()
+[ERROR]   location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[51,42] cannot find symbol
+[ERROR]   symbol:   method getPrice()
+[ERROR]   location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[52,45] cannot find symbol
+[ERROR]   symbol:   method getCategory()
+[ERROR]   location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[53,43] cannot find symbol
+[ERROR]   symbol:   method getImages()
+[ERROR]   location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[54,43] cannot find symbol
+[ERROR]   symbol:   method getColors()
+[ERROR]   location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[55,42] cannot find symbol
+[ERROR]   symbol:   method getSizes()
+[ERROR]   location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[56,46] cannot find symbol
+[ERROR]   symbol:   method getInventory()
+[ERROR]   location: variable productDetails of type com.awadhvastram.backend.model.Product
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[68,36] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[86,17] cannot find symbol
+[ERROR]   symbol:   method setCreatedAt(java.lang.String)
+[ERROR]   location: variable review of type com.awadhvastram.backend.model.Product.Review
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/ProductController.java:[91,25] invalid method reference
+[ERROR]   cannot find symbol
+[ERROR]     symbol:   method getRating()
+[ERROR]     location: class com.awadhvastram.backend.model.Product.Review
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AdminController.java:[41,15] cannot find symbol
+[ERROR]   symbol:   method setRoles(java.util.Set<com.awadhvastram.backend.model.Role>)
+[ERROR]   location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AdminController.java:[43,36] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AdminController.java:[45,16] incompatible types: java.lang.Object cannot be converted to org.springframework.http.ResponseEntity<?>
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AdminController.java:[51,30] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[50,61] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable loginRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.LoginRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[54,63] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable loginRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.LoginRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[54,91] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable loginRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.LoginRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[67,32] constructor JwtResponse in class com.awadhvastram.backend.controller.JwtResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.util.List<java.lang.String>
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[73,74] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable loginRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.LoginRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[82,80] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[82,109] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[84,54] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[85,85] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[87,47] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[90,51] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[91,82] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[93,47] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[96,39] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[97,29] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[98,44] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[100,41] cannot find symbol
+[ERROR]   symbol:   method getRoles()
+[ERROR]   location: variable signUpRequest of type @javax.validation.Valid com.awadhvastram.backend.controller.SignupRequest
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[128,9] cannot find symbol
+[ERROR]   symbol:   method setRoles(java.util.Set<com.awadhvastram.backend.model.Role>)
+[ERROR]   location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[131,71] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[131,112] cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable r of type com.awadhvastram.backend.model.Role
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/AuthController.java:[134,30] constructor MessageResponse in class com.awadhvastram.backend.controller.MessageResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[23,10] cannot find symbol
+[ERROR]   symbol:   method setCreatedAt(java.lang.String)
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[24,10] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[25,10] cannot find symbol
+[ERROR]   symbol:   method setEstimatedDeliveryDate(java.lang.String)
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[27,63] constructor TrackingStep in class com.awadhvastram.backend.model.TrackingStep cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String,java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[32,10] cannot find symbol
+[ERROR]   symbol:   method setTrackingHistory(java.util.ArrayList<com.awadhvastram.backend.model.TrackingStep>)
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[63,16] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[65,56] cannot find symbol
+[ERROR]   symbol:   method getTrackingId()
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[65,89] cannot find symbol
+[ERROR]   symbol:   method getTrackingId()
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[66,20] cannot find symbol
+[ERROR]   symbol:   method setTrackingId(java.lang.String)
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[93,62] constructor TrackingStep in class com.awadhvastram.backend.model.TrackingStep cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: java.lang.String,java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[99,20] cannot find symbol
+[ERROR]   symbol:   method getTrackingHistory()
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[100,20] cannot find symbol
+[ERROR]   symbol:   method setTrackingHistory(java.util.ArrayList<java.lang.Object>)
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/controller/OrderController.java:[102,16] cannot find symbol
+[ERROR]   symbol:   method getTrackingHistory()
+[ERROR]   location: variable order of type com.awadhvastram.backend.model.Order
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[32,46] cannot find symbol
+[ERROR]   symbol:   method getRoles()
+[ERROR]   location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[37,13] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[38,13] cannot find symbol
+[ERROR]   symbol:   method getUsername()
+[ERROR]   location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[39,13] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/security/UserDetailsImpl.java:[40,13] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.awadhvastram.backend.model.User
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/config/SeedConfig.java:[16,37] constructor Role in class com.awadhvastram.backend.model.Role cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: <nulltype>,com.awadhvastram.backend.model.ERole
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/config/SeedConfig.java:[19,37] constructor Role in class com.awadhvastram.backend.model.Role cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: <nulltype>,com.awadhvastram.backend.model.ERole
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/91775/Downloads/zara website/backend/src/main/java/com/awadhvastram/backend/config/SeedConfig.java:[22,37] constructor Role in class com.awadhvastram.backend.model.Role cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found: <nulltype>,com.awadhvastram.backend.model.ERole
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

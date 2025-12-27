@@ -1,0 +1,12 @@
+target/
+!.jar
+.git/
+.gitignore
+.idea/
+.mvn/
+mvnw
+mvnw.cmd
+Dockerfile
+docker-compose.yml
+node_modules/
+.dockerignore
